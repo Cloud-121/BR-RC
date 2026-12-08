@@ -20,19 +20,23 @@ export default function Contact() {
             <ul className="list-none p-0">
               <li className="grid gap-1 border-b border-cream-dark py-3 md:grid-cols-[9rem_1fr] md:gap-3">
                 <strong className="font-semibold text-green">President</strong>
-                <span>Lester May</span>
+                <span>Richard N Bellelo</span>
               </li>
               <li className="grid gap-1 border-b border-cream-dark py-3 md:grid-cols-[9rem_1fr] md:gap-3">
                 <strong className="font-semibold text-green">Vice President</strong>
-                <span>Rick Bellelo</span>
+                <span>Neil Giroir</span>
               </li>
               <li className="grid gap-1 border-b border-cream-dark py-3 md:grid-cols-[9rem_1fr] md:gap-3">
-                <strong className="font-semibold text-green">Treasurer</strong>
-                <span>Phillip Juneau</span>
+                <strong className="font-semibold text-green">Safety Coordinator</strong>
+                <span>Jason Simoneaux</span>
+              </li>
+              <li className="grid gap-1 border-b border-cream-dark py-3 md:grid-cols-[9rem_1fr] md:gap-3">
+                <strong className="font-semibold text-green">Secretary</strong>
+                <span>Jeffrey K Pike</span>
               </li>
               <li className="grid gap-1 py-3 md:grid-cols-[9rem_1fr] md:gap-3">
-                <strong className="font-semibold text-green">Secretary</strong>
-                <span>Jeffery Pike</span>
+                <strong className="font-semibold text-green">Treasurer</strong>
+                <span>Philip Joseph Juneau</span>
               </li>
             </ul>
           </section>
